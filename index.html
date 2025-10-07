@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+  <meta charset="UTF-8">
+  <title>Hazard map_West pit</title>
+  <style>
+    body { 
+      font-family: Arial, sans-serif; 
+      margin: 0;
+      display: flex;
+      justify-content: center;
+    }
+    .container { 
+      position: relative; 
+      display: inline-block; 
+    }
+    .hotspot {
+      position: absolute;
+      width: 60px; height: 20px;
+      background: transparent;
+      cursor: pointer;  
+    }
+    .popup {
+      position: absolute;
+      background: #fff;
+      border: 3px solid red;     /* Улаан хүрээ */
+      padding: 10px;
+      width: 1000px;       
+      box-shadow: 2px 2px 5px #aaa;
+      z-index: 10;
+      opacity: 0;                
+      pointer-events: none;      
+      transform: translateY(30px);
+      transition: opacity 0.5s ease, transform 0.5s ease;
+    }
+    .popup.show {
+      opacity: 1;
+      pointer-events: auto;      
+      transform: translateY(0); 
+    }
+    .popup h3 {
+      font-size: 20px;           
+      background: orange;        
+      padding: 5px;
+      margin: -10px -10px 10px -10px; 
+      color: #000;
+    }
+    .popup img { width: 100%; margin-top: 5px; }
+    .close {
+      color: black;
+      cursor: pointer;
+      float: right;
+      font-size: 48px;           
+      font-weight: bold;
+    }
+    .eng {
+      color: blue;
+      font-style: italic;
+      display: block;
+      margin-top: 8px;
+    }
+  </style>
+  <script>
+    function openPopup(id) {
+      document.getElementById(id).classList.add('show');
+    }
+    function closePopup(id) {
+      document.getElementById(id).classList.remove('show');
+    }
+  </script>
+</head>
+<body>
+  <div class="container">
+    <!-- Суурь зураг -->
+    <img src="PLAN.JPG" width="1000">
+
+    <!-- GT Hazard-8 -->
+    <div class="hotspot" style="left:134.6px; top:80.24px;" onclick="openPopup('GT Hazard-8')"></div>
+    <div id="GT Hazard-8" class="popup" style="left:0; top:32px;">
+      <span class="close" onclick="closePopup('GT Hazard-8')">[x]</span>
+      <h3>GT Hazard-8</h3>
+      <p> 
+        Үерийн ус урсаж хаягдлын овоолго доогуур шургаснаар урд ирмэг дагуу давхар цууралт үүссэн. Тус цууралт нь 1610м түвшинд 750м орчим урттай. Ирмэгээс 1-2м зайд хамгаалалтын хөмсөг тавьж тээвэрлэлтийн замаас тусгаарласан. Цууралт үүссэн тухайн эрсдэлтэй бүсийг тээврийн замаас тусгаарлаж тавьсан  хамгаалалтын хөмсгийг гүйцээх. Аюулгүйн зай авч буулгалт хийх. Буулгалт авсан хэсэгт дозероор дүүргэлт хийж аюулыг арилгасны дараа тэлэлтийн ажлыг эхлүүлэх.
+
+      </p>
+      <img src="GT Hazard-8.jpg" alt="GT Hazard-8 зураг">
+    </div>
+
+    <!-- GT Hazard-9 -->
+    <div class="hotspot" style="left:456.8px; top:302.4px;" onclick="openPopup('GT Hazard-9')"></div>
+    <div id="GT Hazard-9" class="popup" style="left:0; top:32px;">
+      <span class="close" onclick="closePopup('GT Hazard-9')">[x]</span>
+      <h3>GT Hazard-9</h3>
+      <p>
+       Баруун уурхайн 1560-н түвшин, налуу зам 1-н хойд ирмэг хэсгээр R200 нүүрсний давхраас дээр өгөршсөн шаварлаг материалд доголын хэмжээний гулсалт үүссэн. Тус талбайд шинээр аюултай бүсийн хүрээ ялгасан (GT Hazard-9). Налуу зам 1-н зүүн хойд ирмэг хэсгээр давхар хамгаалалтын хөмсөг тавих.
+ 
+      </p>
+      <img src="GT Hazard-9.jpg" alt="GT Hazard-9 зураг">
+    </div>
+
+    <!-- GT Hazard-1 -->
+    <div class="hotspot" style="left:683.4px; top:196px;" onclick="openPopup('GT Hazard-1')"></div>
+    <div id="GT Hazard-1" class="popup" style="left:0; top:32px;">
+      <span class="close" onclick="closePopup('GT Hazard-1')">[x]</span>
+      <h3>GT Hazard-1</h3>
+      <p>
+        Стрип 2-3 уурхайн урд өндөр хананы ирмэг дагуу өгөршсөн хөрс чулуулагтай зөөлөн материал дээр ирмэг дагуу цууралтууд үүссэн. Гадарга дээр хэд хэдэн цууралтууд байгаа ба мониторинг хийх зорилгоор дөрвөн кракметр багаж байршуулан хэмжилтийг тогтмол хийж байна. Цууралттай хажуу налуугийн дээд хэсгээр ойр техник тоног төхөөрөмжийг байрлуулахгүй.
+
+      </p>
+      <img src="GT Hazard-1.jpg" alt="GT Hazard-1 зураг">
+    </div>
+
+    <!-- GT Hazard-2 -->
+    <div class="hotspot" style="left:702.01px; top:95.56px;" onclick="openPopup('GT Hazard-2')"></div>
+    <div id="GT Hazard-2" class="popup" style="left:0; top:32px;">
+      <span class="close" onclick="closePopup('GT Hazard-2')">[x]</span>
+      <h3>GT Hazard-2</h3>
+      <p>
+      Өгөршсөн хөрс чулуулагтай зөөлөн материал дээр ирмэг дагуу дугуй хэлбэрийн цууралтууд үүссэн. Цууралттай хажуу налуугийн ойр хийгдэх тэсэлгээний нэгж зарцуулалтыг боломжит бага түвшинд байлгах, тэсэлгээний дараа тухайн хэсгийн ирмэг дагуух үзлэгийг тогтмол хийж, өөрчлөлтийг мэдээлэх. Цууралттай хажуу налуугийн дээд болон доод хэсгээр ойр техник тоног төхөөрөмжийг байрлуулахгүй.
+
+      </p>
+      <img src="GT Hazard-2.jpg" alt="GT Hazard-2 зураг">
+    </div>
+
+    <!-- GT Hazard-3 -->
+    <div class="hotspot" style="left:569.7px; top:76.61px;" onclick="openPopup('GT Hazard-3')"></div>
+    <div id="GT Hazard-3" class="popup" style="left:0; top:32px;">
+      <span class="close" onclick="closePopup('GT Hazard-3')">[x]</span>
+      <h3>GT Hazard-3</h3>
+      <p>
+         Өгөршсөн хөрс чулуулагтай зөөлөн материал дээр ирмэг дагуу дугуй хэлбэрийн цууралтууд үүссэн. Цууралттай хажуу налуугийн ойр хийгдэх тэсэлгээний нэгж зарцуулалтыг боломжит бага түвшинд байлгах, тэсэлгээний дараа тухайн хэсгийн ирмэг дагуух үзлэгийг тогтмол хийж, өөрчлөлтийг мэдээлэх. Цууралттай хажуу налуугийн дээд болон доод хэсгээр ойр техник тоног төхөөрөмжийг байрлуулахгүй.
+      </p>
+      <img src="GT Hazard-3.jpg" alt="GT Hazard-3 зураг">
+    </div>
+
+    <!-- GT Hazard-7 -->
+    <div class="hotspot" style="left:682px; top:516.5px;" onclick="openPopup('GT Hazard-7')"></div>
+    <div id="GT Hazard-7" class="popup" style="left:0; top:32px;">
+      <span class="close" onclick="closePopup('GT Hazard-7')">[x]</span>
+      <h3>GT Hazard-7</h3>
+      <p>
+        Үерийн ус урсаж хаягдлын овоолго доогуур шургаснаас үүдэж суулт өгч, давхар цууралт үүссэн. Тус цууралт нь 1570м түвшинд 160м орчим урттай. Ирмэгээс 1-2м зайд хамгаалалтын хөмсөг тавьж тээвэрлэлтийн замаас тусгаарласан. Цууралт үүссэн тухайн эрсдэлтэй бүсийг тээврийн замаас тусгаарлаж тавьсан  хамгаалалтын хөмсгийг гүйцээх. Аюулгүйн зай авч буулгалт хийх. Буулгалт авсан хэсэгт дозероор дүүргэлт хийж аюулыг арилгасны дараа тэлэлтийн ажлыг эхлүүлэх.
+
+      </p>
+      <img src="GT Hazard-7.jpg" alt="GT Hazard-7 зураг">
+    </div>
+
+   
+
+  </div>
+</body>
+</html>
